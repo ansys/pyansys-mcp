@@ -26,10 +26,10 @@ classifiers = [
 ]
 dependencies = [
   "ansys-aedt-mcp==0.2.4",
-  "ansys-fluent-mcp==0.5.0",
+  "ansys-fluent-mcp==0.9.0",
   "ansys-lumerical-mcp==0.1.0",
   "ansys-mapdl-mcp==0.3.2",
-  "ansys-mechanical-mcp==0.3.0",
+  "ansys-mechanical-mcp==0.3.1",
 ]
 optional-dependencies = {}
 urls.Discussions = "https://github.com/ansys/pyansys-mcp/discussions"
@@ -40,7 +40,7 @@ urls.Source = "https://github.com/ansys/pyansys-mcp"
 
 [dependency-groups]
 doc = [
-  "ansys-sphinx-theme==1.12.0",
+  "ansys-sphinx-theme==1.12.1",
   "jinja2>=3.1.6",
   "pillow>=12.2.0",
   "pygithub>=2.9.1",
