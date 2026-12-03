@@ -83,3 +83,17 @@ projects:
     feedback:
       issues: https://github.com/ansys/pycfx-mcp/issues/new
       discussions: https://github.com/ansys/pycfx-mcp/discussions
+
+  pyansys-geometry_mcp:
+    name: PyAnsys Geometry-MCP
+    repository: https://github.com/ansys/pyansys-geometry-mcp
+    description: Model Context Protocol for Ansys Geometry. Streamline parametric geometry creation and design optimization with AI assistance.
+    thumbnail: _static/ansys_logo_transparent_white.png
+    status: stable
+    tags: [Geometry, CAD, Modeling]
+    icon: _static/icons/structures.svg
+    documentation:
+      base: https://geometry-mcp.docs.pyansys.com
+    feedback:
+      issues: https://github.com/ansys/pyansys-geometry-mcp/issues/new
+      discussions: https://github.com/ansys/pyansys-geometry-mcp/discussions
