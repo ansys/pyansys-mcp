@@ -26,7 +26,7 @@ classifiers = [
 ]
 dependencies = [
   "ansys-aedt-mcp==0.2.4",
-  "ansys-fluent-mcp==0.9.0",
+  "ansys-fluent-mcp==0.10.0",
   "ansys-geometry-mcp==0.1.0",
   "ansys-lumerical-mcp==0.1.0",
   "ansys-mapdl-mcp==0.3.2",
