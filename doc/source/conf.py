@@ -85,6 +85,9 @@ extensions = [
     "sphinxcontrib.mermaid",
 ]
 
+sd_fontawesome_latex = "fontawesome5"
+mermaid_cmd = "mmdc.cmd" if os.name == "nt" else "mmdc"
+
 
 # Static files
 templates_path = ["_templates"]
