@@ -97,3 +97,17 @@ projects:
     feedback:
       issues: https://github.com/ansys/pyansys-geometry-mcp/issues/new
       discussions: https://github.com/ansys/pyansys-geometry-mcp/discussions
+
+  pyhps_mcp:
+    name: PyHPS-MCP
+    repository: https://github.com/ansys/pyhps-mcp
+    description: Model Context Protocol for Ansys HPC Platform Services (HPS). Streamline high-performance computing workflows with AI-driven setup and analysis.
+    thumbnail: _static/ansys_logo_transparent_white.png
+    status: stable
+    tags: [HPS, Simulation]
+    icon: _static/icons/structures.svg
+    documentation:
+      base: https://hps-mcp.docs.pyansys.com
+    feedback:
+      issues: https://github.com/ansys/pyhps-mcp/issues/new
+      discussions: https://github.com/ansys/pyhps-mcp/discussions
